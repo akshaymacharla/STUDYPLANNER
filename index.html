@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h2>StudyPlanner</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active">
+                        <a href="#">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span>Tasks</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Calendar</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-bars-progress"></i>
+                            <span>Progress</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Akshay&background=random" alt="Profile">
+                    <div class="user-info">
+                        <h4>Akshay</h4>
+                        <p>Student</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header>
+                <div class="header-greeting">
+                    <h1>Welcome Back, Akshay <span class="wave">👋</span></h1>
+                    <p>Let's map out your day!</p>
+                </div>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="btn-icon" title="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="btn-icon">
+                        <i class="fa-solid fa-bell"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Stats Cards -->
+            <section class="stats-grid">
+                <div class="card stat-card">
+                    <div class="card-icon blue">
+                        <i class="fa-solid fa-list-ul"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Today's Tasks</h3>
+                        <p class="stat-value">5 Tasks</p>
+                        <p class="stat-sub">Remaining</p>
+                    </div>
+                </div>
+                <div class="card stat-card">
+                    <div class="card-icon green">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Study Time</h3>
+                        <p class="stat-value">3h 20m</p>
+                        <p class="stat-sub">Today</p>
+                    </div>
+                </div>
+                <div class="card stat-card">
+                    <div class="card-icon purple">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>Focus Score</h3>
+                        <p class="stat-value">85%</p>
+                        <p class="stat-sub">Keep it up!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Task List Section -->
+            <section class="tasks-section">
+                <div class="section-header">
+                    <h2>Upcoming Tasks</h2>
+                    <button class="btn-primary">+ Add New</button>
+                </div>
+
+                <div class="task-list">
+                    <div class="card task-card">
+                        <div class="task-status pending"></div>
+                        <div class="task-details">
+                            <h4>Complete Java Assignment</h4>
+                            <p>Due: Tomorrow, 10:00 AM</p>
+                        </div>
+                        <div class="task-meta">
+                            <span class="tag">Programming</span>
+                            <button class="btn-check"><i class="fa-solid fa-check"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="card task-card">
+                        <div class="task-status in-progress"></div>
+                        <div class="task-details">
+                            <h4>Revise CSS Layouts</h4>
+                            <p>Due: Today, 5:00 PM</p>
+                        </div>
+                        <div class="task-meta">
+                            <span class="tag">Design</span>
+                            <button class="btn-check"><i class="fa-solid fa-check"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="card task-card">
+                        <div class="task-status pending"></div>
+                        <div class="task-details">
+                            <h4>Practice DSA Questions</h4>
+                            <p>Due: Friday, 11:59 PM</p>
+                        </div>
+                        <div class="task-meta">
+                            <span class="tag">Algorithm</span>
+                            <button class="btn-check"><i class="fa-solid fa-check"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
